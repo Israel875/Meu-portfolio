@@ -1,11 +1,13 @@
-# 🚀 Meu Portfólio — Israel Santos
+# 🚀 Portfólio — Israel Santos
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat-square&logo=typescript)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css)
-![Status](https://img.shields.io/badge/status-online-brightgreen?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=flat&logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css)
+![Status](https://img.shields.io/badge/status-online-brightgreen)
 
-> Portfólio pessoal desenvolvido com Next.js, TypeScript e Tailwind CSS, com animações modernas e modo dark/light.
+Portfólio pessoal desenvolvido com **Next.js**, **TypeScript** e **Tailwind CSS**, reunindo meus principais projetos, habilidades e experiências como Desenvolvedor Java Full Stack Júnior.
+
+🌐 **Deploy:** [israelsantos.vercel.app](https://israelsantos.vercel.app)
 
 ---
 
@@ -25,10 +27,12 @@
 
 | Tecnologia | Uso |
 |---|---|
-| [Next.js 16](https://nextjs.org/) | Framework React |
-| [TypeScript](https://www.typescriptlang.org/) | Tipagem estática |
-| [Tailwind CSS](https://tailwindcss.com/) | Estilização utilitária |
-| [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) | Sistema de partículas |
+| Next.js 16 | Framework React (SSR + SSG) |
+| TypeScript | Tipagem estática |
+| Tailwind CSS | Estilização utilitária |
+| Canvas API | Sistema de partículas animadas |
+
+> A tarefa requisita React — Next.js é um framework construído sobre React, atendendo ao requisito. Tailwind CSS foi adotado como método de estilização modular em substituição a CSS Modules.
 
 ---
 
@@ -71,18 +75,53 @@ Acesse [http://localhost:3000](http://localhost:3000) no navegador.
 
 ---
 
-## 📬 Contato
+## 📂 Projetos Apresentados
 
-<a href="mailto:is3638973@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/Israel875">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/seu-usuario">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+### 🛒 RA Loja Virtual
+E-commerce completo em produção para cliente real, com integração de pagamento via InfinitePay, cálculo de frete pelos Correios, notificações via WhatsApp e deploy com domínio personalizado.
+- **Tecnologias:** Next.js, TypeScript, Supabase, Tailwind CSS
+- **Live:** [ravirtual.com.br](https://ravirtual.com.br)
+- **Repositório:** [github.com/Israel875/ravirtual](https://github.com/Israel875/ravirtual)
 
 ---
 
-<p align="center">Feito com ❤️ por <strong>Israel Santos</strong></p>
+### 📦 Sistema de Almoxarifado
+Sistema web completo de gerenciamento de estoque com CRUD de produtos e matérias-primas, algoritmo de sugestão de produção e layout responsivo. Desenvolvido como teste técnico baseado em necessidade real de empresa.
+- **Tecnologias:** Java, Spring Boot, React, PostgreSQL, Docker, JWT
+- **Backend:** [github.com/Israel875/inventory-system-backend](https://github.com/Israel875/inventory-system-backend)
+- **Frontend:** [github.com/Israel875/inventory-system-frontend](https://github.com/Israel875/inventory-system-frontend)
+
+---
+
+### ⚙️ Tasks API
+API REST de gerenciamento de tarefas com autenticação JWT, controle de usuários, Spring Security, banco PostgreSQL e containerização com Docker.
+- **Tecnologias:** Java, Spring Boot, Spring Security, JWT, PostgreSQL, Docker
+- **Repositório:** [github.com/Israel875/tasks-api](https://github.com/Israel875/tasks-api)
+
+---
+
+### ✅ Todo-List
+Aplicação React com gerenciamento global de estado usando Context API e Hooks, focada em arquitetura limpa e performance.
+- **Tecnologias:** React, JavaScript, Context API
+- **Repositório:** [github.com/Israel875/Todo-list](https://github.com/Israel875/Todo-list)
+
+---
+
+## 🌐 Deploy
+
+O portfólio está hospedado gratuitamente na **Vercel** com deploy automático a cada push na branch `main`.
+
+🔗 [israelsantos.vercel.app](https://israelsantos.vercel.app)
+
+---
+
+## 📬 Contato
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/israellsantos)
+- 📧 [is3638973@gmail.com](mailto:is3638973@gmail.com)
+- 💻 [GitHub](https://github.com/Israel875)
+- 📱 [WhatsApp](https://wa.me/554498379408)
+
+---
+
+Feito com ❤️ por **Israel Santos**
